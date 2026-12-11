@@ -4,8 +4,8 @@ Donate link: https://www.wpzoom.com/
 Tags: social icons, social media icons, share buttons, click to chat, whatsapp
 Requires at least: 6.5
 Requires PHP: 7.4
-Tested up to: 7.1
-Stable tag: 5.0.4
+Tested up to: 7.2
+Stable tag: 5.0.5
 License: GNU General Public License v2.0 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -111,6 +111,10 @@ You can view the plugin live in all our themes at [WPZOOM](https://www.wpzoom.co
 * Floating contact launcher that connects visitors to WhatsApp, Telegram, Messenger & Viber
 * Customizable launcher position, color, open/close icons and button size
 * Show or hide the button on mobile devices
+
+= Works with AI =
+
+Connect Claude, ChatGPT or another AI assistant to your site with the free [WPZOOM AI Connect](https://wordpress.org/plugins/wpzoom-ai-connect/) plugin, then ask it to add a WhatsApp chat button or find social icons that still link to Twitter. WPZOOM Social Icons registers its own abilities, so any MCP connector that supports the WordPress Abilities API can use them.
 
 = PRO Features =
 
@@ -290,6 +294,10 @@ Floating Buttons is a PRO feature that displays your social sharing icons as a f
 12. Icon library: browse and search 2,400+ icons
 
 == Changelog ==
+
+= 5.0.5 =
+* NEW: Manage with AI page with social icons prompts, AI abilities and one-click setup of WPZOOM AI Connect
+* Fixed: the Social Icons block was offered when converting other plugins' legacy widgets
 
 = 5.0.4 =
 * Minor bug fix

@@ -3,14 +3,14 @@
  * Plugin Name:         WPZOOM Social Icons: Widget & Block, Share Buttons & Click to Chat
  * Plugin URI:          https://www.wpzoom.com/plugins/social-share/
  * Description:         One floating button for every way visitors reach you: an AI chat that answers from your own pages (powered by Yamidoo), Click to Chat for WhatsApp, Telegram, Messenger and Viber, plus social icons and share buttons. 1000+ icons, Gutenberg block, widget and Elementor.
- * Version:             5.0.4
+ * Version:             5.0.5
  * Author:              WPZOOM
  * Author URI:          https://www.wpzoom.com/
  * Text Domain:         social-icons-widget-by-wpzoom
  * License:             GNU General Public License v2.0 or later
  * License URI:         http://www.gnu.org/licenses/gpl-2.0.txt
  * Requires at least:   6.5
- * Tested up to:        7.1
+ * Tested up to:        7.2
  *
  * @package WPZOOM_Social_Icons
  */
@@ -57,7 +57,15 @@ if ( ! class_exists( 'WPZOOM_Connect_Overview' ) ) {
 	require_once plugin_dir_path( __FILE__ ) . 'includes/classes/class-wpzoom-connect-whats-new.php';
 }
 
-// "Manage with AI": offers the free WPZOOM AI Connect plugin until it is active.
+// Installs, activates and links to the free WPZOOM AI Connect plugin (shared by WPZOOM products).
+require_once plugin_dir_path( __FILE__ ) . 'includes/classes/class-wpzoom-ai-connect-installer.php';
+
+// Abilities for AI assistants (WordPress 6.9+ Abilities API).
+if ( ! class_exists( 'WPZOOM_Social_Icons_Abilities' ) ) {
+	require_once plugin_dir_path( __FILE__ ) . 'includes/classes/class-wpzoom-social-icons-abilities.php';
+}
+
+// "Manage with AI": example prompts, WPZOOM AI Connect and the write access switch.
 if ( is_admin() && ! class_exists( 'WPZOOM_Connect_AI_Connect' ) ) {
 	require_once plugin_dir_path( __FILE__ ) . 'includes/classes/class-wpzoom-connect-ai-connect.php';
 }
